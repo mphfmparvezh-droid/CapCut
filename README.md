@@ -1,1 +1,1 @@
-# SmothCam-
+CapCut Pro
